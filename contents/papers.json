@@ -1,1068 +1,1121 @@
 [
   {
-    "title": "Large Selective Kernel Network for Remote Sensing Object Detection",
+    "title": "RF-DETR: Neural Architecture Search for Real-Time Detection Transformers",
+    "year": 2026,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5bed8703db85ab27dc32f6a42f8fbdb6-Abstract-Conference.html",
     "tags": [
-      "频率与特征",
-      "遥感"
-    ],
-    "note": "#note-lsknet"
-  },
-  {
-    "title": "Dynamic Coarse-To-Fine Learning for Oriented Tiny Object Detection",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Small Object Detection via Coarse-to-fine Proposal Generation and Imitation Learning",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "ScaleKD: Distilling Scale-Aware Knowledge in Small Object Detector",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Hierarchical alignment network for domain adaptive object detection in aerial images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Detecting tiny objects in aerial images: A normalized Wasserstein distance and a new benchmark",
-    "tags": [
-      "小目标",
-      "遥感"
-    ],
-    "note": "#note-nwd"
-  },
-  {
-    "title": "SCLNet: A Scale-Robust Complementary Learning Network for Object Detection in UAV Images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Poly Kernel Inception Network for Remote Sensing Detection",
-    "tags": [
-      "频率与特征",
-      "遥感"
-    ]
-  },
-  {
-    "title": "A Tiny Object Detection Method Based on Explicit Semantic Guidance for Remote Sensing Images",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "FFCA-YOLO for Small Object Detection in Remote Sensing Images",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "TAM-TR: Text-guided attention multi-modal transformer for object detection in UAV images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "OGMN: Occlusion-guided Multi-task Network for Object Detection in UAV Images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Adaptive Sparse Convolutional Networks with Global Context Enhancement for Faster Object Detection on Drone Images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "OpenRSD: Towards Open-prompts for Object Detection in Remote Sensing Images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "AeroGen: Enhancing Remote Sensing Object Detection with Diffusion-Driven Data Generation",
-    "tags": [
-      "频率与特征",
-      "遥感"
-    ]
-  },
-  {
-    "title": "PDiscoNet: Semantically consistent part discovery for fine-grained recognition",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "The devil is in the fine-grained details: Evaluating open-vocabulary object detectors for fine-grained understanding",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "WildlifeMapper: Aerial Image Analysis for Multi-Species Detection and Identification",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Scale-MAE: A Scale-Aware Masked Autoencoder for Multiscale Geospatial Representation Learning",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Semi-DETR: Semi-Supervised Object Detection with Detection Transformers",
-    "tags": [
-      "DETR",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "RemoteCLIP: A Vision Language Foundation Model for Remote Sensing",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Towards Generalized UAV Object Detection: A Novel Perspective from Frequency Domain Disentanglement",
-    "tags": [
-      "频率与特征",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Learning Taxonomic Trees with Hierarchical Representation Regularization for Large Multimodal Models",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "SET: Spectral Enhancement for Tiny Object Detection",
-    "tags": [
-      "小目标",
-      "频率与特征"
-    ]
-  },
-  {
-    "title": "Feature Information Driven Position Gaussian Distribution Estimation for Tiny Object Detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "DQ-DETR: DETR with Dynamic Query for Tiny Object Detection",
-    "tags": [
-      "小目标",
       "DETR"
-    ]
-  },
-  {
-    "title": "A DeNoising FPN with Transformer R-CNN for Tiny Object Detection",
-    "tags": [
-      "小目标",
-      "频率与特征"
-    ]
-  },
-  {
-    "title": "PETDet: Proposal Enhancement for Two-Stage Fine-Grained Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
+    ],
+    "collection": "混合监督与候选优化",
+    "note": "#note-rfdetr"
   },
   {
     "title": "D-FINE: Redefine Regression Task in DETRs as Fine-grained Distribution Refinement",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2410.13842",
     "tags": [
       "DETR"
-    ]
-  },
-  {
-    "title": "Gold-YOLO: Efficient Object Detector via Gather-and-Distribute Mechanism",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "YOLO-Master: MOE-Accelerated with Specialized Transformers for Enhanced Real-time Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "DEIM: DETR with Improved Matching for Fast Convergence",
-    "tags": [
-      "DETR",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "HA-RDet: Hybrid Anchor Rotation Detector for Oriented Object Detection",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Locate Anything on Earth: Advancing Open-Vocabulary Object Detection for Remote Sensing Community",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "ORSATR-X: A Foundation Model based on Differential-and-Excitation Networks for Optical Remote Sensing Object Recognition",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Balanced Hierarchical Contrastive Learning with Decoupled Queries for Fine-grained Object Detection in Remote Sensing Images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Adapting Vehicle Detectors for Aerial Imagery to Unseen Domains with Weak Supervision",
-    "tags": [
-      "遥感",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Generalized Diffusion Detector: Mining Robust Features from Diffusion Models for Domain-Generalized Detection",
-    "tags": [
-      "频率与特征"
-    ]
-  },
-  {
-    "title": "Visual-RFT: Visual Reinforcement Fine-Tuning",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "KLDet: Detecting Tiny Objects in Remote Sensing Images via Kullback–Leibler Divergence",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Bucketed Ranking-based Losses for Efficient Training of Object Detectors",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "FineCLIP: Self-distilled Region-based CLIP for Better Fine-grained Understanding",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Adaptive Part Learning for Fine-Grained Generalized Category Discovery: A Plug-and-Play Enhancement",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "CCDet: Confidence-Consistent Learning for Dense Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "PaQ-DETR: Learning Pattern and Quality-Aware Dynamic Queries for Object Detection",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "PSEDET: Revisiting the Power of Pseudo Label in Incremental Object Detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Balancing Two Classifiers via A Simplex ETF Structure for Model Calibration",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "RF-DETR: Neural Architecture Search for Real-Time Detection Transformers",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "Be Confident in What You Know: Bayesian Parameter Efficient Fine-Tuning of Vision Foundation Models",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Unc-SOD: An Uncertainty Learning Framework for Small Object Detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Toward Accurate and Robust Pedestrian Detection via Variational Inference",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Efficient and Accurate Object Detection With Asymmetric Progressive Semi-Decoupled Head and Harmonic Focal Loss",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Resolution Preserving and Utilization Network for Tiny Object Detection in Large-Size Remote Sensing Imagery",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Systematic Evaluation of Uncertainty Calibration in Pretrained Object Detectors",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "ESOD: Efficient Small Object Detection on High-Resolution Images",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "HR-SemNet: A High-Resolution Network for Enhanced Small Object Detection With Local Contextual Semantics",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Completing Missing Entities: Exploring Consistency Reasoning for Remote Sensing Object Detection",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "On Calibration of Object Detectors: Pitfalls, Evaluation and Baselines",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "RHCNet: Residual-Guided Hierarchical Calibration Network for Robust Underwater Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Multiclass Confidence and Localization Calibration for Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Rank-DETR for High Quality Object Detection",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "Uncertainty-Aware Gradient Stabilization for Small Object Detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "FADL-Net: Frequency-Assisted Dynamic Learning Network for Oriented Object Detection in Remote Sensing Images",
-    "tags": [
-      "频率与特征",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Adaptive Important Region Selection with Reinforced Hierarchical Search for Dense Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "A Novel Dense Object Detector With Scale Balanced Sample Assignment and Refinement",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "CTOD: Cross-Attentive Task-Alignment for One-Stage Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Incorporating Multiscale Context and Task-Consistent Focal Loss into Oriented Object Detection",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Negative-Core Sample Knowledge Distillation for Oriented Object Detection in Remote Sensing Image",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Cascade-DETR: Delving into High-Quality Universal Object Detection",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "RARE: Learn to RAnk and REtrieve for Monocular 3D Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Automated Model Evaluation for Object Detection via Prediction Consistency and Reliability",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Oriented Tiny Object Detection: A Dataset, Benchmark, and Dynamic Unbiased Learning",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Detection Transformer with Stable Matching",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Harmonious Teacher for Cross-Domain Object Detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Decoupled DETR: Spatially Disentangling Localization and Classification for Improved End-to-End Object Detection",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "Probabilistic Intersection-Over-Union for Training and Evaluation of Oriented Object Detectors",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "An Erudite Fine-Grained Visual Classification Model",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Hybrid Proposal Refiner: Revisiting DETR Series from the Faster R-CNN Perspective",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "MI-DETR: An Object Detection Model with Multi-time Inquiries Mechanism",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "Anchor-Intermediate Detector: Decoupling and Coupling Bounding Boxes for Accurate Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "DiffusionDet: Diffusion Model for Object Detection",
-    "tags": [
-      "频率与特征"
-    ]
-  },
-  {
-    "title": "Extreme Point Supervised Instance Segmentation",
-    "tags": [
-      "标签与匹配",
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Projecting Points to Axes: Oriented Object Detection via Point-Axis Representation",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Adaptive Bounding Box Uncertainties via Two-Step Conformal Prediction",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Bayesian Detector Combination for Object Detection with Crowdsourced Annotations",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Unbalanced Optimal Transport: A Unified Framework for Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Not Every Side Is Equal: Localization Uncertainty Estimation for Semi-Supervised 3D Object Detection",
-    "tags": [
-      "标签与匹配",
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Vision Transformers Are Good Mask Auto-Labelers",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Deep-NFA: A deep a contrario framework for tiny object detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "DM-EFS: Dynamically Multiplexed Expanded Features Set Form for Robust and Efficient Small Object Detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Frequency-Adaptive Dilated Convolution for Semantic Segmentation",
-    "tags": [
-      "频率与特征",
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Bridging Precision and Confidence: A Train-Time Loss for Calibrating Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Union-over-Intersections: Object Detection Beyond Winner-Takes-All",
-    "tags": [
-      "其他视觉研究"
-    ]
+    ],
+    "collection": "混合监督与候选优化",
+    "note": "#note-dfine"
   },
   {
     "title": "Frequency-Aware Feature Fusion for Dense Image Prediction",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TPAMI.2024.3449959",
     "tags": [
       "频率与特征"
     ],
-    "note": "#note-freqfusion"
-  },
-  {
-    "title": "Visible and Clear: Finding Tiny Objects in Difference Map",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Breathing New Life into Small Object Detection with Detection-Oriented Rectification",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "HS-FPN: High Frequency and Spatial Perception FPN for Tiny Object Detection",
-    "tags": [
-      "小目标",
-      "频率与特征"
-    ]
-  },
-  {
-    "title": "Confidence Propagation Cluster: Unleash Full Potential of Object Detectors",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Seeing Clearly and Detecting Precisely: Perceptual Enhancement and Focus Calibration for Small-Object Detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Tiny object detection based on dynamic scale-awareness label assignment and contextual enhancement",
-    "tags": [
-      "小目标",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "CODI: Contextual Object Detection via Image Inpainting",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Regression-Guided Refocusing Learning With Feature Alignment for Remote Sensing Tiny Object Detection",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Center-Symmetry Representation-Based High-Quality Localization Detector for Oriented Object Detection",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "CFENet: Contextual Feature Enhancement Network for Tiny Object Detection in Aerial Images",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Improved Gaussian Wasserstein Distance: A Smooth Adaptive New Metric for Remote Sensing Tiny Object Detection",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Confluence: A Robust Non-IoU Alternative to Non-Maxima Suppression in Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Adaptive spatial and scale label assignment for anchor-free object detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Non-Maximum Suppression Guided Label Assignment for Object Detection in Crowd Scenes",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Task-Wise Sampling Convolutions for Arbitrary-Oriented Object Detection in Aerial Images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Multistage Enhancement Network for Tiny Object Detection in Remote Sensing Images",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Sample Weighting with Hierarchical Equalization Loss for Dense Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Automatic Label Assignment for Object Detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "TBNet: A texture and boundary-aware network for small weak object detection in remote-sensing imagery",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "DHLA: Dynamic Hybrid Label Assignment for End-to-End Object Detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "EASE-DETR: Easing the Competition among Object Queries",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "SADet: A semantic-aware tiny object detection network against missed detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "DAWDet: A dynamic content-aware multi-branch framework with adaptive wavelet boosting for small object detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "FSENet: Feature suppression and enhancement network for tiny object detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Effective Lymph Nodes Detection in CT Scans Using Location Debiased Query Selection and Contrastive Query Representation in Transformer",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Structure-Adaptive Oriented Object Detection Network for Remote Sensing Images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "DAVE - A Detect-and-Verify Paradigm for Low-Shot Counting",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Salience DETR: Enhancing Detection Transformer with Hierarchical Salience Filtering Refinement",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "Semantic Differentiation Aids Oriented Small Object Detection",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Centric Probability-Based Sample Selection for Oriented Object Detection",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Noise-Robust tiny object localization with flows",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Gradient Calibration Loss for Fast and Accurate Oriented Bounding Box Regression",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Multi-clue Consistency Learning to Bridge Gaps Between General and Oriented Object in Semi-supervised Detection",
-    "tags": [
-      "遥感",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Integrating Diverse Assignment Strategies into DETRs",
-    "tags": [
-      "DETR",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Relation DETR: Exploring Explicit Position Relation Prior for Object Detection",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "Mr. DETR: Instructive Multi-Route Training for Detection Transformers",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "Enhancing Source-Free Domain Adaptive Object Detection with Low-confidence Pseudo Label Distillation",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "DN-TOD: Robust tiny object detection amidst label noise",
-    "tags": [
-      "小目标",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Less is More: Focus Attention for Efficient DETR",
-    "tags": [
-      "DETR"
-    ]
-  },
-  {
-    "title": "Ray Denoising: Depth-aware Hard Negative Sampling for Multi-view 3D Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "LEOD: Label-Efficient Object Detection for Event Cameras",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Consistent-Teacher: Towards Reducing Inconsistent Pseudo-Targets in Semi-Supervised Object Detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "MixTeacher: Mining Promising Labels With Mixed Scale Teacher for Semi-Supervised Object Detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Adaptive Dual Uncertainty Optimization: Boosting Monocular 3D Object Detection under Test-Time Shifts",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "HINTED: Hard Instance Enhanced Detector with Mixed-Density Feature Fusion for Sparsely-Supervised 3D Object Detection",
-    "tags": [
-      "频率与特征",
-      "标签与匹配",
-      "其他视觉研究"
-    ]
+    "collection": "混合监督与候选优化",
+    "note": "#note-freqfusion",
+    "alias": "FreqFusion"
   },
   {
     "title": "MS-DETR: Efficient DETR Training with Mixed Supervision",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_MS-DETR_Efficient_DETR_Training_with_Mixed_Supervision_CVPR_2024_paper.html",
     "tags": [
       "DETR",
       "标签与匹配"
-    ]
-  },
-  {
-    "title": "Open-World Objectness Modeling Unifies Novel Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "DETRs with Collaborative Hybrid Assignments Training",
-    "tags": [
-      "DETR",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "LMD: Light-Weight Prediction Quality Estimation for Object Detection in Lidar Point Clouds",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Visible-Thermal Tiny Object Detection: A Benchmark Dataset and Baselines",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "RFLA: Gaussian Receptive Field based Label Assignment for Tiny Object Detection",
-    "tags": [
-      "小目标",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Pick of the Bunch: Detecting Infrared Small Targets Beyond Hit-Miss Trade-Offs via Selective Rank-Aware Attention",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "SIRST-5K: Exploring Massive Negatives Synthesis With Self-Supervised Learning for Robust Infrared Small Target Detection",
-    "tags": [
-      "小目标",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Infrared Small Target Detection with Scale and Location Sensitivity",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Correlation Loss: Enforcing Correlation between Classification and Localization",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "RemDet: Rethinking Efficient Model Design for UAV Object Detection",
-    "tags": [
-      "遥感"
-    ]
+    ],
+    "collection": "混合监督与候选优化",
+    "note": "#note-hybrid"
   },
   {
     "title": "Dense Distinct Query for End-to-End Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_Dense_Distinct_Query_for_End-to-End_Object_Detection_CVPR_2023_paper.html",
     "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Towards Region-Adaptive Feature Disentanglement and Enhancement for Small Object Detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Dome-DETR: DETR with Density-Oriented Feature-Query Manipulation for Efficient Tiny Object Detection",
-    "tags": [
-      "小目标",
       "DETR",
-      "遥感"
-    ]
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化",
+    "note": "#note-ddq",
+    "alias": "DDQ"
   },
   {
-    "title": "Small object detection in UAV aerial imagery through domain consistency optimization for cross-resolution semantic alignment",
+    "title": "DETRs With Hybrid Matching",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Jia_DETRs_With_Hybrid_Matching_CVPR_2023_paper.html",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化",
+    "note": "#note-hybrid",
+    "alias": "H-DETR"
+  },
+  {
+    "title": "Large Selective Kernel Network for Remote Sensing Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Li_Large_Selective_Kernel_Network_for_Remote_Sensing_Object_Detection_ICCV_2023_paper.html",
+    "tags": [
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化",
+    "note": "#note-lsknet",
+    "alias": "LSKNet"
+  },
+  {
+    "title": "Detecting tiny objects in aerial images: A normalized Wasserstein distance and a new benchmark",
+    "year": 2022,
+    "url": "https://doi.org/10.1016/j.isprsjprs.2022.06.002",
     "tags": [
       "小目标",
       "遥感"
-    ]
-  },
-  {
-    "title": "A dynamic context-aware aggregation strategy for small object detection",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Position Guided Dynamic Receptive Field Network: A Small Object Detection Friendly to Optical and SAR Images",
-    "tags": [
-      "小目标"
-    ]
-  },
-  {
-    "title": "Dynamic selection of Gaussian samples for object detection on drone images via shape sensing",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Cross-scale adaptive transformer with hierarchical feature synergy for aerial small object detection",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
+    ],
+    "collection": "混合监督与候选优化",
+    "note": "#note-nwd",
+    "alias": "NWD"
   },
   {
     "title": "A bio-inspired spatial-frequency synergistic model for small object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2026.113464",
     "tags": [
       "小目标",
       "频率与特征"
     ]
   },
   {
-    "title": "MSNet: Multi-Scale Network for Object Detection in Remote Sensing Images",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "FMSD: Focal Multi-Scale Shape-Feature Distillation Network for Small Fasteners Detection in Electric Power Scene",
+    "title": "A Closer Look at Cross-Domain Few-Shot Object Detection: Fine-Tuning Matters and Parallel Decoder Helps",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yu_A_Closer_Look_at_Cross-Domain_Few-Shot_Object_Detection_Fine-Tuning_Matters_CVPR_2026_paper.html",
     "tags": [
       "其他视觉研究"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
-    "title": "Multimodal Causal Reasoning for UAV Object Detection",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Attention-Based Mean-Max Balance Assignment for Oriented Object Detection in Optical Remote Sensing Images",
-    "tags": [
-      "遥感",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Similar Category Enhancement Network for Discrimination on Small Object Detection",
+    "title": "A dynamic context-aware aggregation strategy for small object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2025.112127",
     "tags": [
       "小目标"
     ]
   },
   {
-    "title": "CSPCL: Category Semantic Prior Contrastive Learning for Deformable DETR-Based Prohibited Item Detectors",
+    "title": "A Multi-Level Detection Strategy via Anomaly Detection for More Accurate Target Recognition in Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TCSVT.2026.3723102",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "A Simple Baseline with Placement Prior for Point-Supervised Oriented Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/978-3-032-37038-9_33",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Adaptive image zoom-in with bounding box transformation for UAV object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.isprsjprs.2026.01.036",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Balanced Hierarchical Contrastive Learning with Decoupled Queries for Fine-grained Object Detection in Remote Sensing Images",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Balanced_Hierarchical_Contrastive_Learning_with_Decoupled_Queries_for_Fine-grained_Object_CVPR_2026_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Better Matching, Less Forgetting: A Quality-Guided Matcher for Transformer-based Incremental Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i13.38046",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Beyond Boundaries: Leveraging Vision Foundation Models for Source-Free Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i14.38173",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Breathing New Life into Small Object Detection with Detection-Oriented Rectification",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TPAMI.2026.3704810",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Bridging the Scale Gap: Balanced Tiny and General Object Detection in Remote Sensing Imagery",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/tgrs.2026.3749594",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "BTKD++: Beyond Teachers by Critically Distilling Knowledge from Teacher’s Bias",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/s11263-026-02924-x",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Calibrate Before Adapt: Training-Free Pseudo-Label Calibration for Semi-Supervised Cross-Domain Few-Shot Object Detection",
+    "year": 2026,
+    "url": "https://eccv.ecva.net/virtual/2026/poster/5788",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CASA-Net: Context-Aware Small-Object Adaptation Network for UAV Aerial Images",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/rs18142327",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CDNet: Consistency-Driven Semi-Supervised Object Detection for Remote Sensing",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/JSTARS.2026.3679397",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CerDETR: Cell-Prior Empowered DETR for Cervical Lesion Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/978-3-032-37592-6_2",
     "tags": [
       "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CGSA: Class-Guided Slot-Aware Adaptation for Source-Free Object Detection",
+    "year": 2026,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8bc206375a519687066424099f06e189-Abstract-Conference.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CODE: Cross-Modal Calibration and Dynamic Suppression for Open World Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1145/3767308.3836545",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CODI: Contextual Object Detection via Image Inpainting",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3664446",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Completing Missing Entities: Exploring Consistency Reasoning for Remote Sensing Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TIP.2025.3648164",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Contrastive Hypergraph Source-free Domain Adaptive Object Detection in Adverse Weather Conditions",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.24532",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CroSS-DETR: Semantic Retrieval-Guided Alignment and Scale-Conditioned Localization-Quality Reweighting for Optical-to-SAR Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3758044",
+    "tags": [
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Cross-scale adaptive transformer with hierarchical feature synergy for aerial small object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2025.112822",
+    "tags": [
+      "小目标",
+      "遥感"
     ]
   },
   {
-    "title": "CSFPR-RTDETR: Real-Time Small Object Detection Network for UAV Images Based on Cross-Spatial-Frequency Domain and Position Relation",
+    "title": "CSGC: Cross-Stage Geometric Conditioning for Oriented Object Detection in Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3749998",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DAHI: a fast and efficient density aided hyper inference technique for large scene object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2025.112228",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DAWDet: A dynamic content-aware multi-branch framework with adaptive wavelet boosting for small object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2025.112979",
     "tags": [
       "小目标",
+      "频率与特征"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DeCo-DETR: Decoupled Cognition DETR for efficient Open-Vocabulary Object Detection",
+    "year": 2026,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c9880e45516b42b5c713b2f7967d1a43-Abstract-Conference.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DenseScout: Algorithm-System Co-design for Budgeted Tiny Object Selection on Edge Platforms",
+    "year": 2026,
+    "url": "https://doi.org/10.1145/3767308.3836001",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Density-aware adaptive label assignment for end-to-end dense detection in drone images",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.eswa.2026.133189",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DetectSCI: Toward Object-Guided ROI Reconstruction for High-Resolution Video Snapshot Compressive Imaging",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_DetectSCI_Toward_Object-Guided_ROI_Reconstruction_for_High-Resolution_Video_Snapshot_Compressive_CVPR_2026_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DFA-YOLO: an enhanced YOLOv11-OBB and knowledge distillation-based maize stomata detection system",
+    "year": 2026,
+    "url": "https://doi.org/10.3389/fpls.2026.1852592",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DiffuDETR: Rethinking Detection Transformers with Denoising Diffusion Process",
+    "year": 2026,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e8d91fed4174f84d048cc55953c26475-Abstract-Conference.html",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DN-TOD: Robust tiny object detection amidst label noise",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2026.113448",
+    "tags": [
+      "小目标",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Domain Adaptive Object Detection via Dual-Stream Bilevel-Cycle Optimization",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/978-3-032-37556-8_8",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Domain Adaptive Object Detection via Dynamic Causal Refinement",
+    "year": 2026,
+    "url": "https://proceedings.mlr.press/v306/ma26n.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DPAKS: Reliable DETR Guided by Prior Auxiliary Knowledge for Small Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TMM.2026.3651021",
+    "tags": [
+      "小目标",
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DPF-DETR: Enhancing Drone Image Detection with Density Perception and Multi-Scale Feature Fusion",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/rs18081221",
+    "tags": [
       "DETR",
       "频率与特征",
       "遥感"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
-    "title": "Position-DETR: Step-by-Step Position-Guided Small Object Detection in Remote Sensing Images",
+    "title": "DQA-DETR: Density-Aware Query Allocation DETR for Efficient UAV Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/JSTARS.2026.3731450",
+    "tags": [
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Dual-Level Spatial–Frequency Collaborative Detector for Oriented Object Detection in Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/rs18162845",
+    "tags": [
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Dual-teacher fusion with augmented branch for semi-supervised object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2026.113176",
+    "tags": [
+      "频率与特征",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DyFrDet: Towards Accurate Small Object Detection via Dynamic Frequency Suppression with Label Disambiguation",
+    "year": 2026,
+    "url": "https://doi.org/10.1145/3767308.3835215",
+    "tags": [
+      "小目标",
+      "频率与特征",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Dynamic Adaptive Label Assignment for Tiny Object Detection in Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.1049/cit2.70083",
+    "tags": [
+      "小目标",
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Dynamic Query as Budgeting for Tiny Object Detection",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.33430",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Dynamic selection of Gaussian samples for object detection on drone images via shape sensing",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2025.111978",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "ED-DETR: An edge-guided dual-branch feature optimization network for enhanced small object detection in UAV images",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.isci.2026.115230",
     "tags": [
       "小目标",
       "DETR",
       "遥感"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
-    "title": "SAFF-DETR: An End-to-End Object Detection Network for Remote Sensing Images With Targets of Varying Sizes Based on Scale Adaptation and Frequency Fusion",
+    "title": "Efficient and Accurate Object Detection With Asymmetric Progressive Semi-Decoupled Head and Harmonic Focal Loss",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TIP.2026.3683599",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Enhanced DINO for Cross-Domain Transmission Tower Detection Using Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/rs18132198",
     "tags": [
       "DETR",
-      "频率与特征",
       "遥感"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
-    "title": "RSDS: A Specialized Loss Calculation Method for Dense Small Object Detection in Remote Sensing Images",
+    "title": "ETD-Det: Oriented Object Detection With Spectral Diffusion Encoding and Extended-Gaussian Decoding",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3663195",
+    "tags": [
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Expert-Teacher-Student Collaborative Learning for Domain Adaptive Object Detection",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Expert-Teacher-Student_Collaborative_Learning_for_Domain_Adaptive_Object_Detection_CVPR_2026_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Focus, Align, and Sustain: Counteracting Gradient Dilution in Incremental Object Detection",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.15253",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Foundation Model Priors Enhance Object Focus in Feature Space for Source-Free Object Detection",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/VCR_Foundation_Model_Priors_Enhance_Object_Focus_in_Feature_Space_for_CVPR_2026_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "FSOD-VFM: Few-Shot Object Detection with Vision Foundation Models and Graph Diffusion",
+    "year": 2026,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/03b1043052700b1a471996b0baf309d4-Abstract-Conference.html",
+    "tags": [
+      "频率与特征"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "GEDSR-DETR: A UAV Object Detection Network With Gaussian-Enhanced Features and Dynamic Sparse Relation",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/JSTARS.2026.3733212",
+    "tags": [
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Generalized-Scale Object Counting with Gradual Query Aggregation",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i10.37780",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "GRO-YOLO: Multigranularity Perception for Efficient Small Object Detection From Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/JSTARS.2026.3683563",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Heuristic-inspired Reasoning Priors Facilitate Data-Efficient Referring Object Detection",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Heuristic-inspired_Reasoning_Priors_Facilitate_Data-Efficient_Referring_Object_Detection_CVPR_2026_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "HR-SemNet: A High-Resolution Network for Enhanced Small Object Detection With Local Contextual Semantics",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TIP.2026.3654770",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Image signal process with dynamic class-rebalanced and IoU-threshold for unsupervised domain adaptive dark object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2026.113516",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Improved Gaussian Wasserstein Distance: A Smooth Adaptive New Metric for Remote Sensing Tiny Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TMM.2026.3675527",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Improved noising training detection Transformer based drone image detector",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.engappai.2026.114626",
+    "tags": [
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Integrating Diverse Assignment Strategies into DETRs",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i15.38293",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Interactive Multilevel Fusion With Dynamic Bounding Boxes for Small Object Detection in Clutter",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3730799",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Introducing WSOD-SAM Proposals and Heuristic Pseudo-Fully Supervised Training Strategy for Weakly Supervised Object Detection in Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3651264",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Label-efficient seedling perception via semi-supervised learning and counterfactual spatiotemporal feature rectification",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.plaphe.2026.100278",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Leaf-DETR: Progressive adaptive network with lower matching cost for dense leaves detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.plaphe.2026.100182",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Learning Taxonomic Trees with Hierarchical Representation Regularization for Large Multimodal Models",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2607.02909",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Learning Where to Focus: Density-Driven Guidance for Detecting Dense Tiny Objects",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/tgrs.2026.3708550",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Marginalized Generalized IoU (MGIoU): A Unified Objective Function for Optimizing Convex Parametric Shapes",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i7.37505",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Mind the Gap: Transferring Labels to Align Object Detection Datasets",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kennerley_Mind_the_Gap_Transferring_Labels_to_Align_Object_Detection_Datasets_CVPR_2026_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "MRU-YOLO: Marginal-Utility-Guided Selective Local Re-Observation for Small-Object Detection in UAV Imagery",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/rs18162680",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "MSPL: Multi-Step Pseudo-Labeling for Open-Vocabulary Object Detection",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2510.14792",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Noise-Robust tiny object localization with flows",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2026.113041",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Order Matters: Competition-Guided Query Ordering for RNN-Based Object Detection",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.05191",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Oriented Tiny Object Detection: A Dataset, Benchmark, and Dynamic Unbiased Learning",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TPAMI.2025.3634161",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "ORSATR-X: A Foundation Model based on Differential-and-Excitation Networks for Optical Remote Sensing Object Recognition",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Mo_ORSATR-X_A_Foundation_Model_based_on_Differential-and-Excitation_Networks_for_Optical_CVPR_2026_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "PaQ-DETR: Learning Pattern and Quality-Aware Dynamic Queries for Object Detection",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kang_PaQ-DETR_Learning_Pattern_and_Quality-Aware_Dynamic_Queries_for_Object_Detection_CVPR_2026_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Partial Weakly-Supervised Oriented Object Detection",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Partial_Weakly-Supervised_Oriented_Object_Detection_CVPR_2026_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "PDQ-DETR: Parallel Multi-Scale Perception With Density-Guided Dynamic Query Detection Transformer for Small Object Detection in Remote Sensing Imagery",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/JSTARS.2026.3742334",
+    "tags": [
+      "小目标",
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "PET-DINO: Unifying Visual Cues into Grounding DINO with Prompt-Enriched Training",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fu_PET-DINO_Unifying_Visual_Cues_into_Grounding_DINO_with_Prompt-Enriched_Training_CVPR_2026_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Pixel-level Quality Assessment for Oriented Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i16.38411",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Prompt-Free Universal Region Proposal Network",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Prompt-Free_Universal_Region_Proposal_Network_CVPR_2026_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Prompt-Free Unknown Label Generation for Open World Detection in Remote Sensing",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Azeem_Prompt-Free_Unknown_Label_Generation_for_Open_World_Detection_in_Remote_CVPR_2026_paper.html",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "QASHI: Quality-Aware Scale-Protected Hybrid Inference for Small-Object Detection in Optical and SAR Remote Sensing Imagery",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/rs18203587",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Query-calibrated attention and visibility-aware anisotropic regression for small object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.neucom.2026.134465",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RARE: Learn to RAnk and REtrieve for Monocular 3D Object Detection",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Park_RARE_Learn_to_RAnk_and_REtrieve_for_Monocular_3D_Object_CVPR_2026_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RDA-DETR: Rotation-aware decoupled oriented object detection in aerial images with agent query",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.isprsjprs.2026.07.017",
+    "tags": [
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RDCNet: Rotation-Aware Feature Representation and Aspect-Adaptive Label Assignment for Efficient Arbitrary-Oriented Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/JSTARS.2026.3687230",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "REAL-OW: Rehearsal-free Open World Object Detection with Low-Rank Adaptation and Dual-Stage Objectness Modeling",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2607.03004",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Real-Time Oriented Object Detection Transformer in Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3671683",
+    "tags": [
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Real-Time Source-Free Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/978-3-032-37020-4_17",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Resolution Preserving and Utilization Network for Tiny Object Detection in Large-Size Remote Sensing Imagery",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TIP.2026.3678372",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Rethinking Pseudo-Labels: Multi-Granularity Supervision for Domain Adaptive Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/978-3-032-37258-1_5",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Revisiting Out-of-Distribution Detection in Real-Time Object Detection: From Benchmark Pitfalls to a New Mitigation Paradigm",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TPAMI.2025.3650695",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Reviving the Discarded High-Resolution Feature for Transformer-Based Tiny Object Detection",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.07994",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RHCNet: Residual-Guided Hierarchical Calibration Network for Robust Underwater Object Detection",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RHCNet_Residual-Guided_Hierarchical_Calibration_Network_for_Robust_Underwater_Object_Detection_CVPR_2026_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RiO-DETR: DETR for Real-Time Oriented Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/978-3-032-37083-9_26",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Rotation Decoupled DETR: Task-Aware Spatially Disentanglement for End-to-End Oriented Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3729600",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RSOD: Reliability-Guided Sonar Image Object Detection with Extremely Limited Labels",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i8.37529",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RSTR: An Efficient Detection Network With Cross-Attention Multiscale Feature Aggregation for Remote Sensing Applications",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/JSTARS.2026.3665809",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RT-SDGOD: Real-Time Single-Domain Generalized Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/978-3-032-37324-3_1",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "S²Teacher: Step-by-step Teacher for Sparsely Annotated Oriented Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i9.37634",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SADet: A semantic-aware tiny object detection network against missed detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2025.112624",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SAM 3: Segment Anything with Concepts",
+    "year": 2026,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e0982cbc81401df3430ee1ff780dc7a2-Abstract-Conference.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SCoA: Revisiting Domain Generalized Object Detection with Style-Conditioned Adaptation",
+    "year": 2026,
+    "url": "https://proceedings.mlr.press/v306/jiang26ay.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Seeing Clearly and Detecting Precisely: Perceptual Enhancement and Focus Calibration for Small-Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TNNLS.2026.3651289",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SFPNet: Self-Learning Small Object Detection for Large-Scale Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/JSTARS.2025.3648817",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Shadow-DETR: Alleviating matching conflicts through shadow queries",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.neunet.2025.108524",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Shape-Prior Dynamic Refinement Network with Diffusion Wavelets for Fine-Grained Ship Detection in Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/rs18162649",
+    "tags": [
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Slim-DETR: Real-Time Tiny Object Detection with Efficient Interaction and Gaussian Query",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/978-3-032-37531-5_27",
+    "tags": [
+      "小目标",
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Small object detection in UAV aerial imagery through domain consistency optimization for cross-resolution semantic alignment",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2026.113463",
     "tags": [
       "小目标",
       "遥感"
@@ -1070,229 +1123,2305 @@
   },
   {
     "title": "SMWG-DETR: DETR Enhanced by Fourier Spectral Modulation and Wavelet-Guided Fusion for Tiny Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3655425",
     "tags": [
       "小目标",
       "DETR",
       "频率与特征"
-    ]
-  },
-  {
-    "title": "From Weak Textures to Dense Arrangements: Leveraging Prior Knowledge for Small-Object Detection in Remote Sensing Images",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "ETD-Det: Oriented Object Detection With Spectral Diffusion Encoding and Extended-Gaussian Decoding",
-    "tags": [
-      "频率与特征",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Label Assignment Matters: A Gaussian Assignment Strategy for Tiny Object Detection",
-    "tags": [
-      "小目标",
-      "标签与匹配"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
     "title": "SO-DETR: Small Object Detection Transformer via State Space Duality Encoder and Multigroup Rank Supervision",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3703859",
     "tags": [
       "小目标",
       "DETR",
       "标签与匹配"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
-    "title": "Revisiting Domain-Adaptive Object Detection in Adverse Weather by the Generation and Composition of High-Quality Pseudo-Labels",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "A New Multi-Source Light Detection Benchmark and Semi-Supervised Focal Light Detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Adaptive image zoom-in with bounding box transformation for UAV object detection",
-    "tags": [
-      "遥感"
-    ]
-  },
-  {
-    "title": "Multiscale Gaussian Attention Mechanism for Tiny-Object Detection in Remote Sensing Images",
-    "tags": [
-      "小目标",
-      "遥感"
-    ]
-  },
-  {
-    "title": "Foundation Model Priors Enhance Object Focus in Feature Space for Source-Free Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Dual-teacher fusion with augmented branch for semi-supervised object detection",
-    "tags": [
-      "频率与特征",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Image signal process with dynamic class-rebalanced and IoU-threshold for unsupervised domain adaptive dark object detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "FSOD-VFM: Few-Shot Object Detection with Vision Foundation Models and Graph Diffusion",
-    "tags": [
-      "频率与特征"
-    ]
-  },
-  {
-    "title": "GUIDED: Granular Understanding via Identification, Detection, and Discrimination for Fine-Grained Open-Vocabulary Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Targeted False Positive Synthesis via Detector-guided Adversarial Diffusion Attacker for Robust Polyp Detection",
-    "tags": [
-      "频率与特征"
-    ]
-  },
-  {
-    "title": "Minuscule Cell Detection in AS-OCT Images with Progressive Field-of-View Focusing",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "YOLO-MS: Rethinking Multi-Scale Representation Learning for Real-Time Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "MonoTTA: Fully Test-Time Adaptation for Monocular 3D Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Revisiting Out-of-Distribution Detection in Real-Time Object Detection: From Benchmark Pitfalls to a New Mitigation Paradigm",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "ELDET: Early-Learning Distillation with Noisy Labels for Object Detection",
-    "tags": [
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "Category-Aware Dynamic Label Assignment With High-Quality Proposals for Oriented Object Detection",
+    "title": "SOAR: Semi-Supervised Open-Vocabulary Aerial Object Detection via Dual-Aware Enhanced Prior Denoising",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i9.37671",
     "tags": [
       "遥感",
       "标签与匹配"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
-    "title": "MoCaE: Mixture of Calibrated Experts Significantly Improves Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "CQ-DINO: Mitigating Gradient Dilution via Category Queries for Vast Vocabulary Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Generalized-Scale Object Counting with Gradual Query Aggregation",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Retrieval-Augmented Open-Vocabulary Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "When Pixel Difference Patterns Meet ViT: PiDiViT for Few-Shot Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "BTKD++: Beyond Teachers by Critically Distilling Knowledge from Teacher’s Bias",
+    "title": "SOOD++: Leveraging Unlabeled Data to Boost Oriented Object Detection",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2407.01016",
     "tags": [
       "标签与匹配"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
-    "title": "ViT-UWA: Vision Transformer Underwater-Adapter for Dense Predictions Beneath the Water Surface",
+    "title": "SPMR: Bridging Set Prediction and Multi-Positive Recognition for Fine-Grained Object Detection in Remote Sensing Images",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/tgrs.2026.3743901",
     "tags": [
-      "其他视觉研究"
-    ]
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
-    "title": "Relation Knowledge Distillation by Auxiliary Learning for Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "FeatAug-DETR: Enriching One-to-Many Matching for DETRs With Feature Augmentation",
-    "tags": [
-      "DETR",
-      "标签与匹配"
-    ]
-  },
-  {
-    "title": "CrossKD: Cross-Head Knowledge Distillation for Object Detection",
-    "tags": [
-      "其他视觉研究"
-    ]
-  },
-  {
-    "title": "Large Self-Supervised Models Bridge the Gap in Domain Adaptive Object Detection",
+    "title": "SPWOOD: Sparse Partial Weakly-Supervised Oriented Object Detection",
+    "year": 2026,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5d5d2f63064a7da1336965bd027ea845-Abstract-Conference.html",
     "tags": [
       "标签与匹配"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
-    "title": "Better Matching, Less Forgetting: A Quality-Guided Matcher for Transformer-based Incremental Object Detection",
+    "title": "STAR-IOD: Scale-decoupled Topology Alignment with Pseudo-label Refinement for Remote Sensing Incremental Object Detection",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.20738",
     "tags": [
+      "遥感",
       "标签与匹配"
-    ]
+    ],
+    "collection": "混合监督与候选优化"
   },
   {
     "title": "Strip R-CNN: Large Strip Convolution for Remote Sensing Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i15.38217",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Symbiosis-Inspired Knowledge Distillation for Incremental Object Detection",
+    "year": 2026,
+    "url": "https://proceedings.mlr.press/v306/zeng26c.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Task-guided dynamic feature selection and loss optimization for multi-scale defect detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.aei.2026.104772",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "TCD: Towards consistent and unified single stage object detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.neucom.2026.132720",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Tiny object detection based on dynamic scale-awareness label assignment and contextual enhancement",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.patcog.2025.112449",
+    "tags": [
+      "小目标",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Tiny object detection via implicit feature fusion and hybrid metric adaptive label assignment",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.knosys.2026.116218",
+    "tags": [
+      "小目标",
+      "频率与特征",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Tiny Object Detection via Normalized Gaussian Label Assignment and Multi-Scale Hybrid Attention",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/rs18030396",
+    "tags": [
+      "小目标",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Towards Balanced Supervision: Cumulative Quality-Based Dynamic Assignment for Fine-Grained Remote Sensing Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/rs18091406",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Towards Efficient Semi-Supervised Object Detection with Detection Transformer",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TPAMI.2025.3642123",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Towards Sparsely Annotated Open-World Object Detection",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2608.12714",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "UHR-DETR: Efficient End-to-End Small Object Detection for Ultrahigh-Resolution Remote Sensing Imagery",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TGRS.2026.3737831",
+    "tags": [
+      "小目标",
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Unc-SOD: An Uncertainty Learning Framework for Small Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TIP.2026.3654892",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Unified Interaction Consistency Learning for Single-Source Domain-Generalized Object Detection in Urban Scene",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i15.38263",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "ViT-UWA: Vision Transformer Underwater-Adapter for Dense Predictions Beneath the Water Surface",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TIP.2026.3682126",
+    "tags": [
+      "其他视觉研究"
+    ]
+  },
+  {
+    "title": "VLM4RSDet: Collaborative Optimization with Vision-Language Model for Enhancing Remote Sensing Object Detection",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shi_VLM4RSDet_Collaborative_Optimization_with_Vision-Language_Model_for_Enhancing_Remote_Sensing_CVPR_2026_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Weakly Supervised Object Detection for Aerial Images With Instance-Aware Label Assignment",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TCSVT.2025.3609322",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "WeDetect: Fast Open-Vocabulary Object Detection as Retrieval",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fu_WeDetect_Fast_Open-Vocabulary_Object_Detection_as_Retrieval_CVPR_2026_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "YOLO-IOD: Towards Real Time Incremental Object Detection",
+    "year": 2026,
+    "url": "https://doi.org/10.1609/aaai.v40i15.38271",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "YOLO-Master: MOE-Accelerated with Specialized Transformers for Enhanced Real-time Detection",
+    "year": 2026,
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lin_YOLO-Master_MOE-Accelerated_with_Specialized_Transformers_for_Enhanced_Real-time_Detection_CVPR_2026_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "A Novel Dense Object Detector With Scale Balanced Sample Assignment and Refinement",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TCSVT.2025.3551912",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "ABBSPO: Adaptive Bounding Box Scaling and Symmetric Prior based Orientation Prediction for Detecting Aerial Image Objects",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Lee_ABBSPO_Adaptive_Bounding_Box_Scaling_and_Symmetric_Prior_based_Orientation_CVPR_2025_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Adapting Vehicle Detectors for Aerial Imagery to Unseen Domains with Weak Supervision",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Fang_Adapting_Vehicle_Detectors_for_Aerial_Imagery_to_Unseen_Domains_with_ICCV_2025_paper.html",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Adaptive Dual Uncertainty Optimization: Boosting Monocular 3D Object Detection under Test-Time Shifts",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Hu_Adaptive_Dual_Uncertainty_Optimization_Boosting_Monocular_3D_Object_Detection_under_ICCV_2025_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Adaptive Part Learning for Fine-Grained Generalized Category Discovery: A Plug-and-Play Enhancement",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Dai_Adaptive_Part_Learning_for_Fine-Grained_Generalized_Category_Discovery_A_Plug-and-Play_CVPR_2025_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Adaptive spatial and scale label assignment for anchor-free object detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.patcog.2025.111549",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Adjacent Teacher: Semi-Supervised Oriented Object Detection Leveraging Adjacent Spatial Consistency Prior in Remote Sensing Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3579430",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "AeroGen: Enhancing Remote Sensing Object Detection with Diffusion-Driven Data Generation",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Tang_AeroGen_Enhancing_Remote_Sensing_Object_Detection_with_Diffusion-Driven_Data_Generation_CVPR_2025_paper.html",
+    "tags": [
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "An Anchor-Free Feature-Enhanced Network for Arbitrary Oriented Ship Detection in High Resolution SAR Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/JSTARS.2025.3605017",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Attention-Based Mean-Max Balance Assignment for Oriented Object Detection in Optical Remote Sensing Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3533553",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Automated Model Evaluation for Object Detection via Prediction Consistency and Reliability",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yoo_Automated_Model_Evaluation_for_Object_Detection_via_Prediction_Consistency_and_ICCV_2025_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Automatic Label Assignment for Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TCSVT.2025.3578021",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Balancing Two Classifiers via A Simplex ETF Structure for Model Calibration",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Ni_Balancing_Two_Classifiers_via_A_Simplex_ETF_Structure_for_Model_CVPR_2025_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "BGHR: Bridging the Gap Between HBox-Supervised and RBox-Supervised Oriented Object Detection via Adaptive Fine-Grained Sample Mining",
+    "year": 2025,
+    "url": "https://doi.org/10.1609/aaai.v39i3.32310",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Category-Aware Dynamic Label Assignment With High-Quality Proposals for Oriented Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TMM.2025.3607785",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Center-Symmetry Representation-Based High-Quality Localization Detector for Oriented Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3554232",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Centric Probability-Based Sample Selection for Oriented Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TCSVT.2024.3509872",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CFENet: Contextual Feature Enhancement Network for Tiny Object Detection in Aerial Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3556469",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CQ-DINO: Mitigating Gradient Dilution via Category Queries for Vast Vocabulary Object Detection",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.18430",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Cross Domain Object Detection via Multi-Granularity Confidence Alignment Based Mean Teacher",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2407.07780",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CrowdQuery: Density-Guided Query Module for Enhanced 2D and 3D Detection in Crowded Scenes",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/IROS60139.2025.11246919",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CSFPR-RTDETR: Real-Time Small Object Detection Network for UAV Images Based on Cross-Spatial-Frequency Domain and Position Relation",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3601828",
+    "tags": [
+      "小目标",
+      "DETR",
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CSPCL: Category Semantic Prior Contrastive Learning for Deformable DETR-Based Prohibited Item Detectors",
+    "year": 2025,
+    "url": "https://doi.org/10.52202/085713-4738",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DCEDet: Tiny Object Detection in Remote Sensing Images Based on Dual-Contrast Feature Enhancement and Dynamic Distance Measurement",
+    "year": 2025,
+    "url": "https://doi.org/10.3390/rs17162876",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DCYOLO: Dual negative weighting label assignment and cross-layer decouple head for YOLO in remote sensing images",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.eswa.2025.127595",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Debiased Teacher for Day-to-Night Domain Adaptive Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Cui_Debiased_Teacher_for_Day-to-Night_Domain_Adaptive_Object_Detection_ICCV_2025_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DEIM: DETR with Improved Matching for Fast Convergence",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Huang_DEIM_DETR_with_Improved_Matching_for_Fast_Convergence_CVPR_2025_paper.html",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Density-Aware DETR With Dynamic Query for End-to-End Tiny Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/JSTARS.2025.3571814",
+    "tags": [
+      "小目标",
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DHLA: Dynamic Hybrid Label Assignment for End-to-End Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TCSVT.2024.3470230",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DiffRefine: Diffusion-based Proposal Specific Point Cloud Densification for Cross-Domain Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Shin_DiffRefine_Diffusion-based_Proposal_Specific_Point_Cloud_Densification_for_Cross-Domain_Object_ICCV_2025_paper.html",
+    "tags": [
+      "频率与特征"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DM-EFS: Dynamically Multiplexed Expanded Features Set Form for Robust and Efficient Small Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Sharma_DM-EFS_Dynamically_Multiplexed_Expanded_Features_Set_Form_for_Robust_and_ICCV_2025_paper.html",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Dome-DETR: DETR with Density-Oriented Feature-Query Manipulation for Efficient Tiny Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1145/3746027.3754861",
+    "tags": [
+      "小目标",
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DS-Det: Single-Query Paradigm and Attention Disentangled Learning for Flexible Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1145/3746027.3755045",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Dual Domain Control via Active Learning for Remote Sensing Domain Incremental Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Dual_Domain_Control_via_Active_Learning_for_Remote_Sensing_Domain_ICCV_2025_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Dynamic Fusion Label Assignment Network for Remote Sensing Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3625573",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "ELDET: Early-Learning Distillation with Noisy Labels for Object Detection",
+    "year": 2025,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6460e378f24da3a79f20ac2640732a00-Abstract-Conference.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "End-to-end video object detection based on dynamic anchor box spatiotemporal decoder and hybrid matching",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.neucom.2025.130177",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "ESOD: Efficient Small Object Detection on High-Resolution Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TIP.2024.3501853",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "ESR-DETR: Explicit spatial relationship-based framework for end-to-end aphid detection under field environment",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.compag.2025.110759",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Feature Information Driven Position Gaussian Distribution Estimation for Tiny Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Bian_Feature_Information_Driven_Position_Gaussian_Distribution_Estimation_for_Tiny_Object_CVPR_2025_paper.html",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "FMSD: Focal Multi-Scale Shape-Feature Distillation Network for Small Fasteners Detection in Electric Power Scene",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TCSVT.2024.3485548",
+    "tags": [
+      "其他视觉研究"
+    ]
+  },
+  {
+    "title": "Fractal Calibration for Long-tailed Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Alexandridis_Fractal_Calibration_for_Long-tailed_Object_Detection_CVPR_2025_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "From Weak Textures to Dense Arrangements: Leveraging Prior Knowledge for Small-Object Detection in Remote Sensing Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3564634",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "FSENet: Feature suppression and enhancement network for tiny object detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.patcog.2025.111425",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Generalized Diffusion Detector: Mining Robust Features from Diffusion Models for Domain-Generalized Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/He_Generalized_Diffusion_Detector_Mining_Robust_Features_from_Diffusion_Models_for_CVPR_2025_paper.html",
+    "tags": [
+      "频率与特征"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "GSDet: Gaussian Splatting for Oriented Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.24963/ijcai.2025/101",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "GUIDED: Granular Understanding via Identification, Detection, and Discrimination for Fine-Grained Open-Vocabulary Object Detection",
+    "year": 2025,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3b00f67a2e03916b26f56b66b38445f7-Abstract-Conference.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "HA-RDet: Hybrid Anchor Rotation Detector for Oriented Object Detection",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2412.14379",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Hausdorff Distance Matching with Adaptive Query Denoising for Rotated Detection Transformer",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/WACV2025/html/Lee_Hausdorff_Distance_Matching_with_Adaptive_Query_Denoising_for_Rotated_Detection_WACV_2025_paper.html",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "HS-FPN: High Frequency and Spatial Perception FPN for Tiny Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1609/aaai.v39i7.32740",
+    "tags": [
+      "小目标",
+      "频率与特征"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Incorporating Multiscale Context and Task-Consistent Focal Loss into Oriented Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3580937",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Large Self-Supervised Models Bridge the Gap in Domain Adaptive Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Lavoie_Large_Self-Supervised_Models_Bridge_the_Gap_in_Domain_Adaptive_Object_CVPR_2025_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "LLM-Assisted Semantic Guidance for Sparsely Annotated Remote Sensing Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Liao_LLM-Assisted_Semantic_Guidance_for_Sparsely_Annotated_Remote_Sensing_Object_Detection_ICCV_2025_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "LLMDet: Learning Strong Open-Vocabulary Object Detectors under the Supervision of Large Language Models",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Fu_LLMDet_Learning_Strong_Open-Vocabulary_Object_Detectors_under_the_Supervision_of_CVPR_2025_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "LMD: Light-Weight Prediction Quality Estimation for Object Detection in Lidar Point Clouds",
+    "year": 2025,
+    "url": "https://doi.org/10.1007/s11263-025-02377-8",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Local to Global: A Sparse Transformer-Based Small Object Detector for Remote Sensing Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3525720",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Locate Anything on Earth: Advancing Open-Vocabulary Object Detection for Remote Sensing Community",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2408.09110",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "MI-DETR: An Object Detection Model with Multi-time Inquiries Mechanism",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Nan_MI-DETR_An_Object_Detection_Model_with_Multi-time_Inquiries_Mechanism_CVPR_2025_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Minuscule Cell Detection in AS-OCT Images with Progressive Field-of-View Focusing",
+    "year": 2025,
+    "url": "https://papers.miccai.org/miccai-2025/0569-Paper2758.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Mr. DETR: Instructive Multi-Route Training for Detection Transformers",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Mr._DETR_Instructive_Multi-Route_Training_for_Detection_Transformers_CVPR_2025_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "MSNet: Multi-Scale Network for Object Detection in Remote Sensing Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.patcog.2024.110983",
     "tags": [
       "遥感"
     ]
   },
   {
-    "title": "Marginalized Generalized IoU (MGIoU): A Unified Objective Function for Optimizing Convex Parametric Shapes",
+    "title": "Multi-clue Consistency Learning to Bridge Gaps Between General and Oriented Object in Semi-supervised Detection",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2407.05909",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Multimodal Causal Reasoning for UAV Object Detection",
+    "year": 2025,
+    "url": "https://proceedings.nips.cc/paper_files/paper/2025/hash/f5a24b8fa97f7073aff5e8baadf583f1-Abstract-Conference.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Multiscale Gaussian Attention Mechanism for Tiny-Object Detection in Remote Sensing Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3591260",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Open-World Objectness Modeling Unifies Novel Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Open-World_Objectness_Modeling_Unifies_Novel_Object_Detection_CVPR_2025_paper.html",
     "tags": [
       "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "OpenRSD: Towards Open-prompts for Object Detection in Remote Sensing Images",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Huang_OpenRSD_Towards_Open-prompts_for_Object_Detection_in_Remote_Sensing_Images_ICCV_2025_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "OV-DQUO: Open-Vocabulary DETR with Denoising Text Query Training and Open-World Unknown Objects Supervision",
+    "year": 2025,
+    "url": "https://doi.org/10.1609/aaai.v39i7.32836",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "P2Object: Single Point Supervised Object Detection and Instance Segmentation",
+    "year": 2025,
+    "url": "https://doi.org/10.1007/s11263-025-02441-3",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Point2RBox-v2: Rethinking Point-supervised Oriented Object Detection with Spatial Layout Among Instances",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yu_Point2RBox-v2_Rethinking_Point-supervised_Oriented_Object_Detection_with_Spatial_Layout_Among_CVPR_2025_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "PointOBB-v2: Towards Simpler, Faster, and Stronger Single Point Supervised Oriented Object Detection",
+    "year": 2025,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/636d57c09a5baacd83722639265802f6-Abstract-Conference.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "PointSR: Self-Regularized Point Supervision for Drone-View Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Li_PointSR_Self-Regularized_Point_Supervision_for_Drone-View_Object_Detection_CVPR_2025_paper.html",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Position Guided Dynamic Receptive Field Network: A Small Object Detection Friendly to Optical and SAR Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TCSVT.2025.3547436",
+    "tags": [
+      "小目标",
+      "遥感"
     ]
   },
   {
-    "title": "DiffRefine: Diffusion-based Proposal Specific Point Cloud Densification for Cross-Domain Object Detection",
+    "title": "Position-DETR: Step-by-Step Position-Guided Small Object Detection in Remote Sensing Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3603636",
+    "tags": [
+      "小目标",
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "PSEDET: Revisiting the Power of Pseudo Label in Incremental Object Detection",
+    "year": 2025,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/3c40417b8dca30c08cc361df5b33ad7e-Abstract-Conference.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "PSRR-MaxpoolNMS++: Fast Non-Maximum Suppression With Discretization and Pooling",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TPAMI.2024.3485898",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Quantification and mitigation of border-level localization deviation for object detectors",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.eswa.2025.127435",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RemDet: Rethinking Efficient Model Design for UAV Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1609/aaai.v39i5.32490",
+    "tags": [
+      "遥感"
+    ]
+  },
+  {
+    "title": "RemoteDPL: A Semi-Supervised Object Detector With Dense Pseudo-Labels for Remote Sensing",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3581206",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RetinaNet-XAG: Multicategory SAR Target Detection Under Sample Imbalance With Oriented Bounding Boxes",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/JSTARS.2025.3617483",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Revisiting DETR for Small Object Detection via Noise-Resilient Query Optimization",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/icme59968.2025.11209405",
+    "tags": [
+      "小目标",
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RO²-DETR: Rotation-equivariant oriented object detection transformer with 1D rotated convolution kernel",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.isprsjprs.2025.06.029",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RT-DETRv3: Real-Time End-to-End Object Detection with Hierarchical Dense Positive Supervision",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/WACV2025/html/Wang_RT-DETRv3_Real-Time_End-to-End_Object_Detection_with_Hierarchical_Dense_Positive_Supervision_WACV_2025_paper.html",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "S³OD: Size-unbiased semi-supervised object detection in aerial images",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.isprsjprs.2025.01.037",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SAFF-DETR: An End-to-End Object Detection Network for Remote Sensing Images With Targets of Varying Sizes Based on Scale Adaptation and Frequency Fusion",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3618293",
+    "tags": [
+      "DETR",
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SARFA-Net: Shape-Aware Label Assignment and Refined Feature Alignment for Arbitrary-Oriented Object Detection in Remote Sensing Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/JSTARS.2025.3532039",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SCIR: A Weakly Supervised Contextual Instance Refinement Method for Remote Sensing",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3640394",
+    "tags": [
+      "遥感",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Self-Classification Enhancement and Correction for Weakly Supervised Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.24963/ijcai.2025/254",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Semantic Differentiation Aids Oriented Small Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TCSVT.2025.3532243",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Semi-supervised weed detection for rapid deployment and enhanced efficiency",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.compag.2025.110410",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SET: Spectral Enhancement for Tiny Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Sun_SET_Spectral_Enhancement_for_Tiny_Object_Detection_CVPR_2025_paper.html",
+    "tags": [
+      "小目标",
+      "频率与特征"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SFUOD: Source-Free Unknown Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Park_SFUOD_Source-Free_Unknown_Object_Detection_ICCV_2025_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Similar Category Enhancement Network for Discrimination on Small Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3628045",
+    "tags": [
+      "小目标"
+    ]
+  },
+  {
+    "title": "SimLTD: Simple Supervised and Semi-Supervised Long-Tailed Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Tran_SimLTD_Simple_Supervised_and_Semi-Supervised_Long-Tailed_Object_Detection_CVPR_2025_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Source-Free Object Detection with Detection Transformer",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/tip.2025.3607621",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SP-DETR: Superior point weak semi-supervised DETR with teacher–student paradigm for crop and weed detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.compag.2025.111130",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SpecDETR: A transformer-based hyperspectral point object detection network",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.isprsjprs.2025.05.005",
+    "tags": [
+      "DETR",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "STEP-DETR: Advancing DETR-based Semi-Supervised Object Detection with Super Teacher and Pseudo-Label Guided Text Queries",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Shehzadi_STEP-DETR_Advancing_DETR-based_Semi-Supervised_Object_Detection_with_Super_Teacher_and_ICCV_2025_paper.html",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Systematic Evaluation of Uncertainty Calibration in Pretrained Object Detectors",
+    "year": 2025,
+    "url": "https://doi.org/10.1007/s11263-024-02219-z",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "TAM-TR: Text-guided attention multi-modal transformer for object detection in UAV images",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.isprsjprs.2025.04.027",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Targeted False Positive Synthesis via Detector-guided Adversarial Diffusion Attacker for Robust Polyp Detection",
+    "year": 2025,
+    "url": "https://papers.miccai.org/miccai-2025/0901-Paper3018.html",
     "tags": [
       "频率与特征"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Task-Wise Sampling Convolutions for Arbitrary-Oriented Object Detection in Aerial Images",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TNNLS.2024.3367331",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "TBNet: A texture and boundary-aware network for small weak object detection in remote-sensing imagery",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.patcog.2024.110976",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Test-Time Adaptive Object Detection with Foundation Model",
+    "year": 2025,
+    "url": "https://doi.org/10.52202/085713-3183",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Tiny Object Detection with Single Point Supervision",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.isprsjprs.2025.05.006",
+    "tags": [
+      "小目标",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Toward Accurate and Robust Pedestrian Detection via Variational Inference",
+    "year": 2025,
+    "url": "https://doi.org/10.1007/s11263-024-02216-2",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Towards Region-Adaptive Feature Disentanglement and Enhancement for Small Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.24963/ijcai.2025/78",
+    "tags": [
+      "小目标"
     ]
+  },
+  {
+    "title": "UAT: Exploring Latent Uncertainty for Semi-Supervised Object Detection in Remote-Sensing Imagery",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TGRS.2025.3586701",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "UN-DETR: Promoting Objectness Learning via Joint Supervision for Unknown Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1609/aaai.v39i5.32579",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Uncertainty-Aware Gradient Stabilization for Small Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Sun_Uncertainty-Aware_Gradient_Stabilization_for_Small_Object_Detection_ICCV_2025_paper.html",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Union-over-Intersections: Object Detection Beyond Winner-Takes-All",
+    "year": 2025,
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b911d5d7dbc600432fcfc8195ea8d0d3-Abstract-Conference.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Visible-Thermal Tiny Object Detection: A Benchmark Dataset and Baselines",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TPAMI.2025.3544621",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "VISO: Accelerating In-orbit Object Detection with Language-Guided Mask Learning and Sparse Inference",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_VISO_Accelerating_In-orbit_Object_Detection_with_Language-Guided_Mask_Learning_and_ICCV_2025_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Visual-RFT: Visual Reinforcement Fine-Tuning",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_Visual-RFT_Visual_Reinforcement_Fine-Tuning_ICCV_2025_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "VL-SAM-V2: Open-World Object Detection with General and Specific Query Fusion",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.18986",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "When Pixel Difference Patterns Meet ViT: PiDiViT for Few-Shot Object Detection",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_When_Pixel_Difference_Patterns_Meet_ViT_PiDiViT_for_Few-Shot_Object_ICCV_2025_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "YOLO-MS: Rethinking Multi-Scale Representation Learning for Real-Time Object Detection",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TPAMI.2025.3538473",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "A DeNoising FPN with Transformer R-CNN for Tiny Object Detection",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2406.05755",
+    "tags": [
+      "小目标",
+      "频率与特征",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "A New Multi-Source Light Detection Benchmark and Semi-Supervised Focal Light Detection",
+    "year": 2024,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8114d5aec06601f02446b9fc9a1d5ba4-Abstract-Datasets_and_Benchmarks_Track.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "A Tiny Object Detection Method Based on Explicit Semantic Guidance for Remote Sensing Images",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/LGRS.2024.3374418",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Adaptive Bounding Box Uncertainties via Two-Step Conformal Prediction",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/12292_ECCV_2024_paper.php",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Adaptive Important Region Selection with Reinforced Hierarchical Search for Dense Object Detection",
+    "year": 2024,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/510950c4e75d8bbe430dbe01c8ad2426-Abstract-Conference.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Bayesian Detector Combination for Object Detection with Crowdsourced Annotations",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8038_ECCV_2024_paper.php",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Be Confident in What You Know: Bayesian Parameter Efficient Fine-Tuning of Vision Foundation Models",
+    "year": 2024,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4f1fbd5ab8d58d0ecf33c95fd46b900e-Abstract-Conference.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Bucketed Ranking-based Losses for Efficient Training of Object Detectors",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7634_ECCV_2024_paper.php",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CCDet: Confidence-Consistent Learning for Dense Object Detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TIP.2024.3378457",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CrossKD: Cross-Head Knowledge Distillation for Object Detection",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Wang_CrossKD_Cross-Head_Knowledge_Distillation_for_Object_Detection_CVPR_2024_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "CTOD: Cross-Attentive Task-Alignment for One-Stage Object Detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TCSVT.2024.3422879",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DAVE - A Detect-and-Verify Paradigm for Low-Shot Counting",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Pelhan_DAVE_-_A_Detect-and-Verify_Paradigm_for_Low-Shot_Counting_CVPR_2024_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Deep-NFA: A deep a contrario framework for tiny object detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/j.patcog.2024.110312",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DETRs Beat YOLOs on Real-time Object Detection",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_DETRs_Beat_YOLOs_on_Real-time_Object_Detection_CVPR_2024_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DI-MaskDINO: A Joint Object Detection and Instance Segmentation Model",
+    "year": 2024,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6f1346bac8b02f76a631400e2799b24b-Abstract-Conference.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DQ-DETR: DETR with Dynamic Query for Tiny Object Detection",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9775_ECCV_2024_paper.php",
+    "tags": [
+      "小目标",
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DTSSNet: Dynamic Training Sample Selection Network for UAV Object Detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2023.3348555",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "EASE-DETR: Easing the Competition among Object Queries",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Gao_EASE-DETR_Easing_the_Competition_among_Object_Queries_CVPR_2024_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Effective Lymph Nodes Detection in CT Scans Using Location Debiased Query Selection and Contrastive Query Representation in Transformer",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5850_ECCV_2024_paper.php",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Enhancing Source-Free Domain Adaptive Object Detection with Low-confidence Pseudo Label Distillation",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11254_ECCV_2024_paper.php",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Extreme Point Supervised Instance Segmentation",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Lee_Extreme_Point_Supervised_Instance_Segmentation_CVPR_2024_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "FADL-Net: Frequency-Assisted Dynamic Learning Network for Oriented Object Detection in Remote Sensing Images",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TII.2024.3378841",
+    "tags": [
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "FeatAug-DETR: Enriching One-to-Many Matching for DETRs With Feature Augmentation",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TPAMI.2024.3381961",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "FFCA-YOLO for Small Object Detection in Remote Sensing Images",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3363057",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "FineCLIP: Self-distilled Region-based CLIP for Better Fine-grained Understanding",
+    "year": 2024,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3122aaa22b2fe83f9cead1a696f65ceb-Abstract-Conference.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Fractional Correspondence Framework in Detection Transformer",
+    "year": 2024,
+    "url": "https://doi.org/10.1145/3664647.3681613",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Frequency-Adaptive Dilated Convolution for Semantic Segmentation",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Chen_Frequency-Adaptive_Dilated_Convolution_for_Semantic_Segmentation_CVPR_2024_paper.html",
+    "tags": [
+      "频率与特征"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Gradient Calibration Loss for Fast and Accurate Oriented Bounding Box Regression",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3367294",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Hierarchical alignment network for domain adaptive object detection in aerial images",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/j.isprsjprs.2024.01.005",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "HINTED: Hard Instance Enhanced Detector with Mixed-Density Feature Fusion for Sparsely-Supervised 3D Object Detection",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xia_HINTED_Hard_Instance_Enhanced_Detector_with_Mixed-Density_Feature_Fusion_for_CVPR_2024_paper.html",
+    "tags": [
+      "频率与特征",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Hybrid Proposal Refiner: Revisiting DETR Series from the Faster R-CNN Perspective",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_Hybrid_Proposal_Refiner_Revisiting_DETR_Series_from_the_Faster_R-CNN_CVPR_2024_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Infrared Small Target Detection with Scale and Location Sensitivity",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/CVPR52733.2024.01656",
+    "tags": [
+      "小目标"
+    ]
+  },
+  {
+    "title": "KLDet: Detecting Tiny Objects in Remote Sensing Images via Kullback–Leibler Divergence",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3382099",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Label Assignment Matters: A Gaussian Assignment Strategy for Tiny Object Detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3430071",
+    "tags": [
+      "小目标",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "LEOD: Label-Efficient Object Detection for Event Cameras",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Wu_LEOD_Label-Efficient_Object_Detection_for_Event_Cameras_CVPR_2024_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Libra-SOD: Balanced label assignment for small object detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/j.knosys.2024.112353",
+    "tags": [
+      "小目标",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "MLP-DINO: Category Modeling and Query Graphing with Deep MLP for Object Detection",
+    "year": 2024,
+    "url": "https://doi.org/10.24963/ijcai.2024/67",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "MoCaE: Mixture of Calibrated Experts Significantly Improves Object Detection",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2309.14976",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "MonoTTA: Fully Test-Time Adaptation for Monocular 3D Object Detection",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6035_ECCV_2024_paper.php",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Multistage Enhancement Network for Tiny Object Detection in Remote Sensing Images",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3363614",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Negative-Core Sample Knowledge Distillation for Oriented Object Detection in Remote Sensing Image",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3492046",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "No-Extra Components Density Map Cropping Guided Object Detection in Aerial Images",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3481415",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Non-Maximum Suppression Guided Label Assignment for Object Detection in Crowd Scenes",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TMM.2023.3293333",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "On Calibration of Object Detectors: Pitfalls, Evaluation and Baselines",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3148_ECCV_2024_paper.php",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "PETDet: Proposal Enhancement for Two-Stage Fine-Grained Object Detection",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2312.10515",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Pick of the Bunch: Detecting Infrared Small Targets Beyond Hit-Miss Trade-Offs via Selective Rank-Aware Attention",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3458896",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Poly Kernel Inception Network for Remote Sensing Detection",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Cai_Poly_Kernel_Inception_Network_for_Remote_Sensing_Detection_CVPR_2024_paper.html",
+    "tags": [
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Probabilistic Intersection-Over-Union for Training and Evaluation of Oriented Object Detectors",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TIP.2023.3348697",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Progressive Exploration-Conformal Learning for Sparsely Annotated Object Detection in Aerial Images",
+    "year": 2024,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/47a287298e7887d1c25d4aabb918bd54-Abstract-Conference.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Projecting Points to Axes: Oriented Object Detection via Point-Axis Representation",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4051_ECCV_2024_paper.php",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "QR-DETR: Query Routing for Detection Transformer",
+    "year": 2024,
+    "url": "https://doi.org/10.1007/978-981-96-0960-4_24",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Ray Denoising: Depth-aware Hard Negative Sampling for Multi-view 3D Object Detection",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6549_ECCV_2024_paper.php",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Regression-Guided Refocusing Learning With Feature Alignment for Remote Sensing Tiny Object Detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3407122",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Relation DETR: Exploring Explicit Position Relation Prior for Object Detection",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6646_ECCV_2024_paper.php",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Relation Knowledge Distillation by Auxiliary Learning for Object Detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TIP.2024.3445740",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RemoteCLIP: A Vision Language Foundation Model for Remote Sensing",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2306.11029",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Retrieval-Augmented Open-Vocabulary Object Detection",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Kim_Retrieval-Augmented_Open-Vocabulary_Object_Detection_CVPR_2024_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Revisiting Domain-Adaptive Object Detection in Adverse Weather by the Generation and Composition of High-Quality Pseudo-Labels",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5312_ECCV_2024_paper.php",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RSDS: A Specialized Loss Calculation Method for Dense Small Object Detection in Remote Sensing Images",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3482358",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Salience DETR: Enhancing Detection Transformer with Hierarchical Salience Filtering Refinement",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Hou_Salience_DETR_Enhancing_Detection_Transformer_with_Hierarchical_Salience_Filtering_Refinement_CVPR_2024_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Sample Weighting with Hierarchical Equalization Loss for Dense Object Detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TMM.2023.3340065",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SCLNet: A Scale-Robust Complementary Learning Network for Object Detection in UAV Images",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2409.07024",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "SIRST-5K: Exploring Massive Negatives Synthesis With Self-Supervised Learning for Robust Infrared Small Target Detection",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3387125",
+    "tags": [
+      "小目标",
+      "标签与匹配"
+    ]
+  },
+  {
+    "title": "SparseFormer: Detecting Objects in HRW Shots via Sparse Vision Transformer",
+    "year": 2024,
+    "url": "https://doi.org/10.1145/3664647.3681043",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Structure-Adaptive Oriented Object Detection Network for Remote Sensing Images",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TGRS.2024.3432878",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "The devil is in the fine-grained details: Evaluating open-vocabulary object detectors for fine-grained understanding",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Bianchi_The_Devil_is_in_the_Fine-Grained_Details_Evaluating_Open-Vocabulary_Object_CVPR_2024_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Toward Effective Traffic Sign Detection via Two-Stage Fusion Neural Networks",
+    "year": 2024,
+    "url": "https://doi.org/10.1109/TITS.2024.3373793",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Towards Generalized UAV Object Detection: A Novel Perspective from Frequency Domain Disentanglement",
+    "year": 2024,
+    "url": "https://doi.org/10.1007/s11263-024-02108-5",
+    "tags": [
+      "频率与特征",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Visible and Clear: Finding Tiny Objects in Difference Map",
+    "year": 2024,
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2515_ECCV_2024_paper.php",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "WildlifeMapper: Aerial Image Analysis for Multi-Species Detection and Identification",
+    "year": 2024,
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Kumar_WildlifeMapper_Aerial_Image_Analysis_for_Multi-Species_Detection_and_Identification_CVPR_2024_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "YOLOv10: Real-Time End-to-End Object Detection",
+    "year": 2024,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/c34ddd05eb089991f06f3c5dc36836e0-Abstract-Conference.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Adaptive Sparse Convolutional Networks with Global Context Enhancement for Faster Object Detection on Drone Images",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Du_Adaptive_Sparse_Convolutional_Networks_With_Global_Context_Enhancement_for_Faster_CVPR_2023_paper.html",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "An Erudite Fine-Grained Visual Classification Model",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Chang_An_Erudite_Fine-Grained_Visual_Classification_Model_CVPR_2023_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Anchor-Intermediate Detector: Decoupling and Coupling Bounding Boxes for Accurate Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Lv_Anchor-Intermediate_Detector_Decoupling_and_Coupling_Bounding_Boxes_for_Accurate_Object_ICCV_2023_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Bridging Precision and Confidence: A Train-Time Loss for Calibrating Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Munir_Bridging_Precision_and_Confidence_A_Train-Time_Loss_for_Calibrating_Object_CVPR_2023_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Cascade-DETR: Delving into High-Quality Universal Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Ye_Cascade-DETR_Delving_into_High-Quality_Universal_Object_Detection_ICCV_2023_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Confluence: A Robust Non-IoU Alternative to Non-Maxima Suppression in Object Detection",
+    "year": 2023,
+    "url": "https://doi.org/10.1109/TPAMI.2023.3273210",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Consistent-Teacher: Towards Reducing Inconsistent Pseudo-Targets in Semi-Supervised Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Consistent-Teacher_Towards_Reducing_Inconsistent_Pseudo-Targets_in_Semi-Supervised_Object_Detection_CVPR_2023_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Correlation Loss: Enforcing Correlation between Classification and Localization",
+    "year": 2023,
+    "url": "https://doi.org/10.1609/aaai.v37i1.25190",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Decoupled DETR: Spatially Disentangling Localization and Classification for Improved End-to-End Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Decoupled_DETR_Spatially_Disentangling_Localization_and_Classification_for_Improved_End-to-End_ICCV_2023_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Detection Transformer with Stable Matching",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Liu_Detection_Transformer_with_Stable_Matching_ICCV_2023_paper.html",
+    "tags": [
+      "标签与匹配",
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DETRs with Collaborative Hybrid Assignments Training",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Zong_DETRs_with_Collaborative_Hybrid_Assignments_Training_ICCV_2023_paper.html",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DiffusionDet: Diffusion Model for Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Chen_DiffusionDet_Diffusion_Model_for_Object_Detection_ICCV_2023_paper.html",
+    "tags": [
+      "频率与特征"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Dynamic Coarse-To-Fine Learning for Oriented Tiny Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Xu_Dynamic_Coarse-To-Fine_Learning_for_Oriented_Tiny_Object_Detection_CVPR_2023_paper.html",
+    "tags": [
+      "小目标",
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Gaussian similarity-based adaptive dynamic label assignment for tiny object detection",
+    "year": 2023,
+    "url": "https://doi.org/10.1016/j.neucom.2023.126285",
+    "tags": [
+      "小目标",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Gold-YOLO: Efficient Object Detector via Gather-and-Distribute Mechanism",
+    "year": 2023,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a0673542a242759ea637972f053b2e0b-Abstract-Conference.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Harmonious Teacher for Cross-Domain Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Deng_Harmonious_Teacher_for_Cross-Domain_Object_Detection_CVPR_2023_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Less is More: Focus Attention for Efficient DETR",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Zheng_Less_is_More_Focus_Attention_for_Efficient_DETR_ICCV_2023_paper.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "MixTeacher: Mining Promising Labels With Mixed Scale Teacher for Semi-Supervised Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Liu_MixTeacher_Mining_Promising_Labels_With_Mixed_Scale_Teacher_for_Semi-Supervised_CVPR_2023_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Multiclass Confidence and Localization Calibration for Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Pathiraja_Multiclass_Confidence_and_Localization_Calibration_for_Object_Detection_CVPR_2023_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Not Every Side Is Equal: Localization Uncertainty Estimation for Semi-Supervised 3D Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Wang_Not_Every_Side_Is_Equal_Localization_Uncertainty_Estimation_for_Semi-Supervised_ICCV_2023_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "OGMN: Occlusion-guided Multi-task Network for Object Detection in UAV Images",
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2304.11805",
+    "tags": [
+      "遥感"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "PDiscoNet: Semantically consistent part discovery for fine-grained recognition",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/van_der_Klis_PDiscoNet_Semantically_consistent_part_discovery_for_fine-grained_recognition_ICCV_2023_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Rank-DETR for High Quality Object Detection",
+    "year": 2023,
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/34074479ee2186a9f236b8fd03635372-Abstract-Conference.html",
+    "tags": [
+      "DETR"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Scale-MAE: A Scale-Aware Masked Autoencoder for Multiscale Geospatial Representation Learning",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Reed_Scale-MAE_A_Scale-Aware_Masked_Autoencoder_for_Multiscale_Geospatial_Representation_Learning_ICCV_2023_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "ScaleKD: Distilling Scale-Aware Knowledge in Small Object Detector",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Zhu_ScaleKD_Distilling_Scale-Aware_Knowledge_in_Small_Object_Detector_CVPR_2023_paper.html",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Semi-DETR: Semi-Supervised Object Detection with Detection Transformers",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_Semi-DETR_Semi-Supervised_Object_Detection_With_Detection_Transformers_CVPR_2023_paper.html",
+    "tags": [
+      "DETR",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Small Object Detection via Coarse-to-fine Proposal Generation and Imitation Learning",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Yuan_Small_Object_Detection_via_Coarse-to-fine_Proposal_Generation_and_Imitation_Learning_ICCV_2023_paper.html",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Unbalanced Optimal Transport: A Unified Framework for Object Detection",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/De_Plaen_Unbalanced_Optimal_Transport_A_Unified_Framework_for_Object_Detection_CVPR_2023_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Vision Transformers Are Good Mask Auto-Labelers",
+    "year": 2023,
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Lan_Vision_Transformers_Are_Good_Mask_Auto-Labelers_CVPR_2023_paper.html",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Confidence Propagation Cluster: Unleash Full Potential of Object Detectors",
+    "year": 2022,
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Shen_Confidence_Propagation_Cluster_Unleash_Full_Potential_of_Object_Detectors_CVPR_2022_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DATE: Dual Assignment for End-to-End Fully Convolutional Object Detection",
+    "year": 2022,
+    "url": "https://arxiv.org/abs/2211.13859",
+    "tags": [
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "QueryDet: Cascaded Sparse Query for Accelerating High-Resolution Small Object Detection",
+    "year": 2022,
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Yang_QueryDet_Cascaded_Sparse_Query_for_Accelerating_High-Resolution_Small_Object_Detection_CVPR_2022_paper.html",
+    "tags": [
+      "小目标"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "RFLA: Gaussian Receptive Field based Label Assignment for Tiny Object Detection",
+    "year": 2022,
+    "url": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3138_ECCV_2022_paper.php",
+    "tags": [
+      "小目标",
+      "标签与匹配"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "DR Loss: Improving Object Detection by Distributional Ranking",
+    "year": 2020,
+    "url": "https://openaccess.thecvf.com/content_CVPR_2020/html/Qian_DR_Loss_Improving_Object_Detection_by_Distributional_Ranking_CVPR_2020_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
+  },
+  {
+    "title": "Prime Sample Attention in Object Detection",
+    "year": 2020,
+    "url": "https://openaccess.thecvf.com/content_CVPR_2020/html/Cao_Prime_Sample_Attention_in_Object_Detection_CVPR_2020_paper.html",
+    "tags": [
+      "其他视觉研究"
+    ],
+    "collection": "混合监督与候选优化"
   }
 ]

@@ -1,57 +1,93 @@
-阅读围绕几个具体问题展开：**小目标为什么漏检、上下文如何帮助识别、特征融合如何保留细节，以及匹配与定位如何影响检测结果。**
+<details id="note-hybrid">
+<summary><strong>H-DETR 与 MS-DETR</strong><span>一个目标能给多少个候选提供监督？</span></summary>
+
+**DETRs With Hybrid Matching** · CVPR 2023
+
+一对一匹配时，一个真实目标只对应一个正样本。H-DETR 在训练时增加一条一对多的辅助分支，让更多查询从同一个目标中学习。推理时只保留原来的一对一分支。
+
+[论文原文](https://openaccess.thecvf.com/content/CVPR2023/html/Jia_DETRs_With_Hybrid_Matching_CVPR_2023_paper.html) · [作者代码](https://github.com/HDETR/H-Deformable-DETR)
+
+**MS-DETR: Efficient DETR Training with Mixed Supervision** · CVPR 2024
+
+MS-DETR 直接给主解码器的查询施加一对多监督。这些查询在推理时也参与预测。把两篇放在一起读，可以沿着一个具体问题比较设计差异——额外的监督信号究竟传给了哪些查询？
+
+[论文原文](https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_MS-DETR_Efficient_DETR_Training_with_Mixed_Supervision_CVPR_2024_paper.html) · [作者代码](https://github.com/Atten4Vis/MS-DETR)
+
+</details>
+
+<details id="note-ddq">
+<summary><strong>DDQ</strong><span>如何让密集候选覆盖更多不同的目标？</span></summary>
+
+**Dense Distinct Query for End-to-End Object Detection** · CVPR 2023
+
+多个几乎重合的候选框可能瞄准了同一个物体。一对一匹配只能选中其中一个，其余相似的候选就会收到相反的训练信号。
+
+DDQ 先在特征图上密集生成候选，再筛出位置有区分度的查询参与匹配。读这篇时，我关心的是相邻的两株杂草会不会在筛选时被当成同一株。要回答这个问题，需要比较筛选前后各自覆盖了多少个真实目标。
+
+[论文原文](https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_Dense_Distinct_Query_for_End-to-End_Object_Detection_CVPR_2023_paper.html) · [作者代码](https://github.com/jshilong/DDQ)
+
+</details>
+
+<details id="note-rfdetr">
+<summary><strong>RF-DETR</strong><span>怎样在检测精度和推理延迟之间做选择？</span></summary>
+
+**RF-DETR: Neural Architecture Search for Real-Time Detection Transformers** · ICLR 2026
+
+给定一台设备和一个数据集，模型要在多长时间内处理完一张图？RF-DETR 用共享权重的架构搜索，比较不同网络配置的精度和延迟。
+
+我把 RF-DETR 作为[检测实验](#experiments)的基线。比较改动前后的模型时，我也会记录输入分辨率和评估协议，避免把输入尺寸带来的差异算到方法上。
+
+[论文原文](https://arxiv.org/abs/2511.09554) · [作者代码](https://github.com/roboflow/rf-detr)
+
+</details>
+
+<details id="note-dfine">
+<summary><strong>D-FINE</strong><span>检测框的边界能否逐层修正？</span></summary>
+
+**D-FINE: Redefine Regression Task in DETRs as Fine-grained Distribution Refinement** · ICLR 2025
+
+D-FINE 把边界位置表示为概率分布，解码器逐层修正这个分布。训练时，深层更精细的定位信息还会通过自蒸馏传给浅层。
+
+我在读这篇时把两个问题分开看。一个是候选框有没有覆盖目标，另一个是边界能否贴合目标。后者更适合结合严格的重叠阈值和逐框对照来观察。
+
+[论文原文](https://arxiv.org/abs/2410.13842) · [作者代码](https://github.com/Peterande/D-FINE)
+
+</details>
 
 <details id="note-lsknet">
-<summary>Large Selective Kernel Network for Remote Sensing Object Detection</summary>
+<summary><strong>LSKNet</strong><span>识别小目标需要看多远的上下文？</span></summary>
 
-### Large Selective Kernel Network for Remote Sensing Object Detection
+**Large Selective Kernel Network for Remote Sensing Object Detection** · ICCV 2023
 
-**ICCV 2023 · 上下文建模 / 遥感检测**
+遥感图像中的小目标只占几个像素，周围的环境也能帮助判断类别。LSKNet 用大核深度卷积提取不同范围的特征，再通过空间选择机制，让不同位置组合各自需要的上下文。
 
-**问题。** 小目标自身的外观信息有限，周围环境可能是判断类别的重要依据；不同目标需要的上下文范围也不同。
-
-**方法。** LSKNet 用大核深度卷积构建不同范围的特征，再通过空间选择机制组合它们，使特征提取能适应不同位置所需的上下文。
-
-**核心设计。** 贡献主要落在特征提取骨干与空间选择机制：大核提供更广的上下文，空间选择机制根据内容调整不同范围特征的组合。
-
-**适用范围。** 论文主要在遥感目标检测基准上验证方法，其他场景中的表现取决于目标特点和数据条件。
+论文在遥感检测数据上验证了这套设计。换到稻田里，我会特别留意背景变化会不会干扰模型对同一类杂草的判断。
 
 [论文原文](https://openaccess.thecvf.com/content/ICCV2023/html/Li_Large_Selective_Kernel_Network_for_Remote_Sensing_Object_Detection_ICCV_2023_paper.html) · [作者代码](https://github.com/zcablii/Large-Selective-Kernel-Network)
 
 </details>
 
 <details id="note-nwd">
-<summary>Detecting tiny objects in aerial images: A normalized Wasserstein distance and a new benchmark</summary>
+<summary><strong>NWD</strong><span>偏移几个像素，对小框意味着什么？</span></summary>
 
-### Detecting tiny objects in aerial images: A normalized Wasserstein distance and a new benchmark
+**Detecting tiny objects in aerial images: A normalized Wasserstein distance and a new benchmark** · ISPRS Journal of Photogrammetry and Remote Sensing · 2022
 
-**ISPRS Journal of Photogrammetry and Remote Sensing · 2022 · 标签分配 / 微小目标**
+很小的框只要偏移几个像素，交并比（IoU）就可能大幅下降，进而改变正负样本的分配。作者提出归一化 Wasserstein 距离和基于排序的分配策略，并重新标注 AI-TOD，发布 AI-TOD-v2。
 
-**问题。** 对很小的框，少量像素的位置偏移就可能显著改变 IoU，影响正负样本分配。外观特征弱之外，监督信号本身也值得检查。
-
-**方法。** 论文提出归一化 Wasserstein 距离（NWD）及基于排序的分配策略（RKA），改善 anchor-based 检测器的训练样本分配，并重新标注 AI-TOD、发布 AI-TOD-v2。
-
-**核心设计。** 距离度量、样本分配和标注质量共同影响监督信号。NWD-RKA 聚焦训练样本分配，标准 AP 仍按既定评价定义计算。
-
-**适用范围。** 论文面向 anchor-based 检测器，应用到采用其他匹配机制的检测器时，需要相应的适配与验证。
+NWD-RKA 解决的是基于锚框的检测器在训练时如何分配样本。评估仍按原有 AP 定义计算，迁移到其他匹配机制也需要单独验证。
 
 [论文原文](https://arxiv.org/abs/2206.13996) · [作者项目页](https://chasel-tsui.github.io/AI-TOD-v2/)
 
 </details>
 
 <details id="note-freqfusion">
-<summary>Frequency-Aware Feature Fusion for Dense Image Prediction</summary>
+<summary><strong>FreqFusion</strong><span>特征融合时如何保留物体边缘？</span></summary>
 
-### Frequency-Aware Feature Fusion for Dense Image Prediction
+**Frequency-Aware Feature Fusion for Dense Image Prediction** · IEEE TPAMI · 2024
 
-**IEEE TPAMI · 2024 · 高频信息 / 特征融合**
+普通上采样与融合可能让同一物体内部的特征不一致，也可能让边界模糊。FreqFusion 通过自适应低通滤波抑制内部干扰，用偏移重采样调整采样位置，再通过自适应高通滤波补充边界细节。
 
-**问题。** 普通上采样与融合可能留下物体内部特征不一致、边界模糊或偏移的问题。高频既可能是有用细节，也可能是干扰。
-
-**方法。** FreqFusion 组合自适应低通滤波、偏移重采样和自适应高通滤波：低通抑制内部不一致，偏移将特征向邻近一致区域重采样，高通补充低层边界细节。
-
-**核心设计。** 不同位置与层级承担不同的频率处理任务：抑制内部干扰与保留边界细节相互配合，共同改善融合特征。
-
-**适用范围。** 方法面向密集预测中的特征融合，实际接入与特征尺度、通道设置及计算开销有关。
+高频信息既包括轮廓也包括噪声。迁移到具体模型时，还要核对特征尺度、通道设置和额外的计算开销。
 
 [论文原文](https://arxiv.org/abs/2408.12879) · [作者代码](https://github.com/ying-fu/FreqFusion)
 
